@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Capturas</title><p>Capturas de Awake in Your Nightmares. Página temporal.</p>
+<script>
+const A='https://appstoreconnect.apple.com';
+addEventListener('message',async e=>{if(e.origin!==A||!/^[a-z0-9-]+\.jpg$/.test(e.data))return;const b=await (await fetch(e.data)).arrayBuffer();e.source.postMessage({n:e.data,b},A,[b])});
+if(opener)opener.postMessage('lista',A);
+</script>

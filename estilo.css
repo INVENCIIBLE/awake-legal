@@ -1,0 +1,20 @@
+@font-face{font-family:Titulo;src:url(titulo.ttf);font-display:swap}
+@font-face{font-family:Texto;src:url(texto.ttf);font-display:swap}
+@font-face{font-family:Texto;font-weight:700;src:url(texto-negrita.ttf);font-display:swap}
+:root{color-scheme:dark;--fondo:#0f0d0b;--hueso:#e6dfcc;--ceniza:#b8af9c;--brasa:#e58550}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--hueso);font:1.1875rem/1.6 Texto,system-ui,sans-serif}
+.portada{background:linear-gradient(#0f0d0b00,#0f0d0b55 60%,var(--fondo)),url(pasillo.jpg) center 40%/cover;padding:clamp(8rem,28vw,17rem) 0 1rem}
+.portada>div,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+h1,h2{font-family:Titulo,Georgia,serif;font-weight:400;text-wrap:balance}
+h1{font-size:clamp(2.25rem,7vw,3.5rem);line-height:1.08;letter-spacing:-.01em;margin:0}
+h2{font-size:1.5rem;line-height:1.25;margin:2.75rem 0 .5rem}
+h3{font-size:1.1875rem;margin:1.5rem 0 0}
+p,ul{margin:.4rem 0 1rem}ul{padding-left:1.2rem}li{margin:.3rem 0}
+a{color:var(--brasa);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--brasa);outline-offset:3px}
+.interior{padding-top:3rem}
+.fecha,footer{color:var(--ceniza)}
+.falta{background:#e58550;color:#0f0d0b;padding:.05em .35em}
+footer{margin-top:3.5rem;padding-bottom:3rem}
+footer a{display:inline-block;padding:.6rem 1.25rem .6rem 0}
